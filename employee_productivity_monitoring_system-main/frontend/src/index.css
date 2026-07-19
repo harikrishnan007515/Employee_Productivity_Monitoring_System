@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #0b131a;
+  --bg-elev: #111c26;
+  --text-main: #e5eef8;
+  --text-muted: #8ea2b8;
+  --line: #263645;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at 20% 20%, #183149 0%, transparent 30%),
+    radial-gradient(circle at 80% 10%, #2c1845 0%, transparent 28%),
+    linear-gradient(180deg, #0b131a 0%, #081017 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
